@@ -505,3 +505,8 @@ C:\Users\Павел\Desktop\Profunion\tests\FunctionalTests\bin\Debug\net6.0\Aut
 C:\Users\Павел\Desktop\Profunion\tests\FunctionalTests\bin\Debug\net6.0\Auth.Infrastructure.dll
 C:\Users\Павел\Desktop\Profunion\tests\FunctionalTests\bin\Debug\net6.0\Auth.Domain.pdb
 C:\Users\Павел\Desktop\Profunion\tests\FunctionalTests\bin\Debug\net6.0\Auth.Infrastructure.pdb
+C:\Users\Павел\Desktop\Profunion\tests\FunctionalTests\bin\Debug\net6.0\EventIntermediate.API.staticwebassets.endpoints.json
+C:\Users\Павел\Desktop\Profunion\tests\FunctionalTests\bin\Debug\net6.0\Users.Application.dll
+C:\Users\Павел\Desktop\Profunion\tests\FunctionalTests\bin\Debug\net6.0\Users.Control.dll
+C:\Users\Павел\Desktop\Profunion\tests\FunctionalTests\bin\Debug\net6.0\Users.Application.pdb
+C:\Users\Павел\Desktop\Profunion\tests\FunctionalTests\bin\Debug\net6.0\Users.Control.pdb

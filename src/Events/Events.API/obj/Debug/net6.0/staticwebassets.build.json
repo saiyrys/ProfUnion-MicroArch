@@ -1,6 +1,6 @@
 {
   "Version": 1,
-  "Hash": "nk2mCQhQgMgFfcUXtdTsJHeb6y27qZofZ7Ewbii7Lg0=",
+  "Hash": "6+DP2TCfCw9cU5UMfKh310uwnhNAG+6W8TtSeKEVKRI=",
   "Source": "Events.API",
   "BasePath": "_content/Events.API",
   "Mode": "Default",
@@ -19,5 +19,6 @@
     }
   ],
   "DiscoveryPatterns": [],
-  "Assets": []
+  "Assets": [],
+  "Endpoints": []
 }

@@ -9,14 +9,14 @@ namespace Users.Domain.Entities
 {
     public partial class User 
     {
-        public string userId { get; set; } = null!;
+        public long userId { get; set; }
         public string userName { get; set; } = null!;
         public string firstName { get; set; } = null!;
         public string lastName { get; set; } = null!;
         public string? middleName { get; set; }
         public string? email { get; set; }
+        public string? salt { get; set; }
         public string password { get; set; } = null!;
-        public string salt { get; set; } = null!;
         public user_role role { get; set; } 
         public DateTime? createdAt { get; set; }
         public DateTime? updatedAt { get; set; }

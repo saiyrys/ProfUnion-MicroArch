@@ -742,11 +742,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\Павел\\Desktop\\Profunion\\src\\Category\\Category.Application\\Category.Application.csproj",
+      "projectUniqueName": "C:\\Users\\Павел\\Desktop\\Микросервисы\\Profunion\\src\\Category\\Category.Application\\Category.Application.csproj",
       "projectName": "Category.Application",
-      "projectPath": "C:\\Users\\Павел\\Desktop\\Profunion\\src\\Category\\Category.Application\\Category.Application.csproj",
+      "projectPath": "C:\\Users\\Павел\\Desktop\\Микросервисы\\Profunion\\src\\Category\\Category.Application\\Category.Application.csproj",
       "packagesPath": "C:\\Users\\Павел\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\Павел\\Desktop\\Profunion\\src\\Category\\Category.Application\\obj\\",
+      "outputPath": "C:\\Users\\Павел\\Desktop\\Микросервисы\\Profunion\\src\\Category\\Category.Application\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -768,8 +768,8 @@
         "net6.0": {
           "targetAlias": "net6.0",
           "projectReferences": {
-            "C:\\Users\\Павел\\Desktop\\Profunion\\src\\Category\\Category.Infrastructure\\Category.Infrastructure.csproj": {
-              "projectPath": "C:\\Users\\Павел\\Desktop\\Profunion\\src\\Category\\Category.Infrastructure\\Category.Infrastructure.csproj"
+            "C:\\Users\\Павел\\Desktop\\Микросервисы\\Profunion\\src\\Category\\Category.Infrastructure\\Category.Infrastructure.csproj": {
+              "projectPath": "C:\\Users\\Павел\\Desktop\\Микросервисы\\Profunion\\src\\Category\\Category.Infrastructure\\Category.Infrastructure.csproj"
             }
           }
         }
@@ -783,7 +783,8 @@
         "enableAudit": "true",
         "auditLevel": "low",
         "auditMode": "direct"
-      }
+      },
+      "SdkAnalysisLevel": "9.0.300"
     },
     "frameworks": {
       "net6.0": {
@@ -814,7 +815,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.400\\RuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.304\\RuntimeIdentifierGraph.json"
       }
     }
   }

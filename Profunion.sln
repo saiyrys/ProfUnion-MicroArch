@@ -82,13 +82,15 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "RejectedApplication", "Reje
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "News", "News", "{E435A244-296A-4080-A7B9-F8A4A1668E5D}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Application.Core", "src\Application\Application.Core\Application.Core.csproj", "{FBA7B74D-C4E8-4F2D-B33A-C1F5F5C009A9}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Application.Core", "src\Application\Application.Core\Application.Core.csproj", "{FBA7B74D-C4E8-4F2D-B33A-C1F5F5C009A9}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Application.Service", "src\Application\Application.Service\Application.Service.csproj", "{0C6146DC-3FB9-4B7C-9232-D5D6BE480EB2}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Application.Service", "src\Application\Application.Service\Application.Service.csproj", "{0C6146DC-3FB9-4B7C-9232-D5D6BE480EB2}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Application.Infrastructure", "src\Application\Application.Infrastructure\Application.Infrastructure.csproj", "{B0204B4F-1FC0-43CB-982B-00B53F9B8922}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Application.Infrastructure", "src\Application\Application.Infrastructure\Application.Infrastructure.csproj", "{B0204B4F-1FC0-43CB-982B-00B53F9B8922}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Application.Web", "src\Application\Application.Web\Application.Web.csproj", "{4238A78B-9253-48F5-ACE5-18B788529C84}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Application.Web", "src\Application\Application.Web\Application.Web.csproj", "{4238A78B-9253-48F5-ACE5-18B788529C84}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Application.Shared", "src\Application\Application.Shared\Application.Shared.csproj", "{F12766D6-D088-40DB-B84E-6E18C0FED7CB}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -204,6 +206,10 @@ Global
 		{4238A78B-9253-48F5-ACE5-18B788529C84}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{4238A78B-9253-48F5-ACE5-18B788529C84}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{4238A78B-9253-48F5-ACE5-18B788529C84}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F12766D6-D088-40DB-B84E-6E18C0FED7CB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F12766D6-D088-40DB-B84E-6E18C0FED7CB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F12766D6-D088-40DB-B84E-6E18C0FED7CB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F12766D6-D088-40DB-B84E-6E18C0FED7CB}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
@@ -247,6 +253,7 @@ Global
 		{0C6146DC-3FB9-4B7C-9232-D5D6BE480EB2} = {10405C07-3ECA-4B97-8485-70ECCCE19F2C}
 		{B0204B4F-1FC0-43CB-982B-00B53F9B8922} = {10405C07-3ECA-4B97-8485-70ECCCE19F2C}
 		{4238A78B-9253-48F5-ACE5-18B788529C84} = {10405C07-3ECA-4B97-8485-70ECCCE19F2C}
+		{F12766D6-D088-40DB-B84E-6E18C0FED7CB} = {10405C07-3ECA-4B97-8485-70ECCCE19F2C}
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
 		SolutionGuid = {6B55CF85-E79B-43AB-8DA6-9F4D0B74CC07}

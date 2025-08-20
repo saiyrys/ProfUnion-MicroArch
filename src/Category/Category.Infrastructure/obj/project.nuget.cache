@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "8c1cAtpjBHE=",
+  "dgSpecHash": "jth5sH5Cu9c=",
   "success": true,
-  "projectFilePath": "C:\\Users\\Павел\\Desktop\\Profunion\\src\\Category\\Category.Infrastructure\\Category.Infrastructure.csproj",
+  "projectFilePath": "C:\\Users\\Павел\\Desktop\\Микросервисы\\Profunion\\src\\Category\\Category.Infrastructure\\Category.Infrastructure.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\Павел\\.nuget\\packages\\microsoft.entityframeworkcore\\6.0.33\\microsoft.entityframeworkcore.6.0.33.nupkg.sha512",
     "C:\\Users\\Павел\\.nuget\\packages\\microsoft.entityframeworkcore.abstractions\\6.0.33\\microsoft.entityframeworkcore.abstractions.6.0.33.nupkg.sha512",

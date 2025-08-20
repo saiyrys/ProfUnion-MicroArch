@@ -1,4 +1,4 @@
-﻿using System;
+﻿/*using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Text;
@@ -39,8 +39,9 @@ namespace Users.Domain.Factories
                 userId = GenerationUniqueId(),
                 userName = userName,
                 password = password,
-               /* role = CheckUserRole(role)*/
+               *//* role = CheckUserRole(role)*//*
             };
         }
     }
 }
+*/

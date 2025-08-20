@@ -9,7 +9,7 @@ namespace Users.Infrastructure.Repositories
 {
     public interface IUserRepository
     {
-        public Task<User> GetUserById(string Id);
+        public Task<User> GetUserById(long Id);
         public Task<User> GetUserByToken(string token);
         public Task<ICollection<User>> GetAllUser();
         public Task<bool> CreateUser(User user);

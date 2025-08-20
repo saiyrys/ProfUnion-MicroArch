@@ -25,15 +25,16 @@ namespace Events.API.HostedService
                     try
                     {
                         using var scope = _serviceScopeFactory.CreateScope();
-                        var consumer = scope.ServiceProvider.GetRequiredService<EventConsumer>();
-                       
+                        var consumer0 = scope.ServiceProvider.GetRequiredService<EventConsumer>();
+                        var consumer1 = scope.ServiceProvider.GetRequiredService<ApplicationQueryConsumer>();
+                        await consumer0.StartConsumingAsync(stoppingToken);
+                        await consumer1.StartConsumingAsync(stoppingToken);
 
-                        await consumer.StartConsumingAsync(stoppingToken);
 
                     }
                     catch (Exception ex)
                     {
-
+                        Console.WriteLine(ex.Message);
                     }
                 }, stoppingToken);
             });

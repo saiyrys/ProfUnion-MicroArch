@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\Павел\\Desktop\\Profunion\\src\\Events\\Events.Domain\\Events.Domain.csproj": {}
+    "C:\\Users\\Павел\\Desktop\\Микросервисы\\Profunion\\src\\Events\\Events.Domain\\Events.Domain.csproj": {}
   },
   "projects": {
-    "C:\\Users\\Павел\\Desktop\\Profunion\\src\\Events\\Events.Domain\\Events.Domain.csproj": {
+    "C:\\Users\\Павел\\Desktop\\Микросервисы\\Profunion\\src\\Events\\Events.Domain\\Events.Domain.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Павел\\Desktop\\Profunion\\src\\Events\\Events.Domain\\Events.Domain.csproj",
+        "projectUniqueName": "C:\\Users\\Павел\\Desktop\\Микросервисы\\Profunion\\src\\Events\\Events.Domain\\Events.Domain.csproj",
         "projectName": "Events.Domain",
-        "projectPath": "C:\\Users\\Павел\\Desktop\\Profunion\\src\\Events\\Events.Domain\\Events.Domain.csproj",
+        "projectPath": "C:\\Users\\Павел\\Desktop\\Микросервисы\\Profunion\\src\\Events\\Events.Domain\\Events.Domain.csproj",
         "packagesPath": "C:\\Users\\Павел\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Павел\\Desktop\\Profunion\\src\\Events\\Events.Domain\\obj\\",
+        "outputPath": "C:\\Users\\Павел\\Desktop\\Микросервисы\\Profunion\\src\\Events\\Events.Domain\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -33,8 +33,8 @@
           "net6.0": {
             "targetAlias": "net6.0",
             "projectReferences": {
-              "C:\\Users\\Павел\\Desktop\\Profunion\\src\\Events\\Events.Shared\\Events.Shared.csproj": {
-                "projectPath": "C:\\Users\\Павел\\Desktop\\Profunion\\src\\Events\\Events.Shared\\Events.Shared.csproj"
+              "C:\\Users\\Павел\\Desktop\\Микросервисы\\Profunion\\src\\Events\\Events.Shared\\Events.Shared.csproj": {
+                "projectPath": "C:\\Users\\Павел\\Desktop\\Микросервисы\\Profunion\\src\\Events\\Events.Shared\\Events.Shared.csproj"
               }
             }
           }
@@ -48,7 +48,8 @@
           "enableAudit": "true",
           "auditLevel": "low",
           "auditMode": "direct"
-        }
+        },
+        "SdkAnalysisLevel": "9.0.300"
       },
       "frameworks": {
         "net6.0": {
@@ -75,18 +76,18 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.400\\RuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.304\\RuntimeIdentifierGraph.json"
         }
       }
     },
-    "C:\\Users\\Павел\\Desktop\\Profunion\\src\\Events\\Events.Shared\\Events.Shared.csproj": {
+    "C:\\Users\\Павел\\Desktop\\Микросервисы\\Profunion\\src\\Events\\Events.Shared\\Events.Shared.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Павел\\Desktop\\Profunion\\src\\Events\\Events.Shared\\Events.Shared.csproj",
+        "projectUniqueName": "C:\\Users\\Павел\\Desktop\\Микросервисы\\Profunion\\src\\Events\\Events.Shared\\Events.Shared.csproj",
         "projectName": "Events.Shared",
-        "projectPath": "C:\\Users\\Павел\\Desktop\\Profunion\\src\\Events\\Events.Shared\\Events.Shared.csproj",
+        "projectPath": "C:\\Users\\Павел\\Desktop\\Микросервисы\\Profunion\\src\\Events\\Events.Shared\\Events.Shared.csproj",
         "packagesPath": "C:\\Users\\Павел\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Павел\\Desktop\\Profunion\\src\\Events\\Events.Shared\\obj\\",
+        "outputPath": "C:\\Users\\Павел\\Desktop\\Микросервисы\\Profunion\\src\\Events\\Events.Shared\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -119,7 +120,8 @@
           "enableAudit": "true",
           "auditLevel": "low",
           "auditMode": "direct"
-        }
+        },
+        "SdkAnalysisLevel": "9.0.300"
       },
       "frameworks": {
         "net6.0": {
@@ -150,7 +152,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.400\\RuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.304\\RuntimeIdentifierGraph.json"
         }
       }
     }

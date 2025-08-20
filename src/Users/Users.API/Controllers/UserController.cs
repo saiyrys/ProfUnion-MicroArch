@@ -54,7 +54,7 @@ namespace Users.API.Controllers
         [ProducesResponseType(200)]
         [ProducesResponseType(400)]
         [ProducesResponseType(404)]
-        public async Task<ActionResult> GetUser(string userId)
+        public async Task<ActionResult> GetUser(long userId)
         {
             var user = await _userService.GetUserById(userId);
 
@@ -70,7 +70,7 @@ namespace Users.API.Controllers
         [ProducesResponseType(200)]
         [ProducesResponseType(400)]
         [ProducesResponseType(404)]
-        public async Task<ActionResult> DeleteUser(string userId)
+        public async Task<ActionResult> DeleteUser(long userId)
         {
             var user = await _userService.DeleteUser(userId);
 

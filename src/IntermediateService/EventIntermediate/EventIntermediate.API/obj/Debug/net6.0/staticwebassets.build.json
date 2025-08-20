@@ -1,11 +1,12 @@
 {
   "Version": 1,
-  "Hash": "VTXXBehuSHvJiQ5c+YeKdvXOe5kZBUuc7QhFbFHtn/U=",
+  "Hash": "G1DbHzUk1L6L+l3OkCQh9gFHM4n65I9z0rl82Ttcmr8=",
   "Source": "EventIntermediate.API",
   "BasePath": "_content/EventIntermediate.API",
   "Mode": "Default",
   "ManifestType": "Build",
   "ReferencedProjectsConfiguration": [],
   "DiscoveryPatterns": [],
-  "Assets": []
+  "Assets": [],
+  "Endpoints": []
 }

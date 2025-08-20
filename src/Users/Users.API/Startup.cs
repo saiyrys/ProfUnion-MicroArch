@@ -3,10 +3,12 @@ using Microsoft.EntityFrameworkCore;
 using Microsoft.IdentityModel.Tokens;
 using System.Text;
 using UserControl;
+using Users.API.HostedService;
 using Users.Application.Interface;
 using Users.Application.Services;
 using Users.Domain.Entities;
 using Users.Infrastructure.Data;
+using Users.Infrastructure.Messaging.Consumer;
 using Users.Infrastructure.Repositories;
 
 namespace Users.API
@@ -65,6 +67,17 @@ namespace Users.API
             services.AddScoped<IUserRepository, UserRepository>();
             services.AddScoped<IUserServices, UserServices>();
             services.AddScoped(typeof(IControl<>), typeof(Control<>));
+
+            services.AddScoped<ApplicationQueryConsumer>();
+            services.AddLogging();
+
+            services.AddSingleton<IHostedService>(provider =>
+            {
+                var scopeFactory = provider.GetRequiredService<IServiceScopeFactory>();
+                var lifeTime = provider.GetRequiredService<IHostApplicationLifetime>();
+
+                return new ConsumerHostedService(scopeFactory, lifeTime);
+            });
 
             /*services.AddScoped<UserFactory, CreateUserFactory>();*/
 

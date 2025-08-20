@@ -69,9 +69,9 @@ namespace Category.Application.Services
             if (deletedCategory is null)
                 throw new ArgumentException("category undefined");
             
-            await Save();
-
             var delete = _context.Remove(deletedCategory);
+
+            await Save();
 
             return true;
         }

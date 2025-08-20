@@ -55,6 +55,7 @@ builder.Services.AddSingleton<IEventCache, EventCache>();
 builder.Services.AddScoped<ISearch, Search>();
 
 builder.Services.AddScoped<EventConsumer>();
+builder.Services.AddScoped<ApplicationQueryConsumer>();
 builder.Services.AddLogging();
 
 builder.Services.AddSingleton<IHostedService>(provider =>

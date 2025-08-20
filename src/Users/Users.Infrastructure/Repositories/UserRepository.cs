@@ -21,7 +21,7 @@ namespace Users.Infrastructure.Repositories
             return await _context.Users.OrderBy(u => u.userId).ToListAsync(); 
         }
 
-        public async Task<User> GetUserById(string Id)
+        public async Task<User> GetUserById(long Id)
         {
             return await _context.Users.Where(u => u.userId == Id).FirstOrDefaultAsync();
         }

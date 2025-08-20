@@ -45,10 +45,10 @@ namespace Users.Application.Services
             return (userDto, totalPage);
 
         }
-        public async Task<GetUserDto> GetUserById(string id)
+        public async Task<GetUserDto> GetUserById(long id)
         {
-            if (string.IsNullOrEmpty(id))
-                throw new ArgumentNullException("id is nothing");
+           /* if (id )
+                throw new ArgumentNullException("id is nothing");*/
 
             var user = await Control.FindByIdAsync(id);
 
@@ -84,7 +84,7 @@ namespace Users.Application.Services
         {
             throw new NotImplementedException();
         }
-        public async Task<bool> DeleteUser(string userId)
+        public async Task<bool> DeleteUser(long userId)
         {
             var userToDelete = await _userRepository.GetUserById(userId);
 

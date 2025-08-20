@@ -1,4 +1,4 @@
-﻿using System;
+﻿/*using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Text;
@@ -15,7 +15,7 @@ namespace Users.Domain.Factories
         public abstract Task<UserDto> CreateUserForSendByEmail(string userName, string password, string role);
         protected string GenerationUniqueId()
             => Guid.NewGuid().ToString();
-        /*protected string CheckUserRole(user_role role)
+        *//*protected string CheckUserRole(user_role role)
         {
             if (string.IsNullOrEmpty(role))
                 throw new ArgumentNullException("Роль не была указана");
@@ -24,6 +24,7 @@ namespace Users.Domain.Factories
                 return role;
 
             return "USER";
-        }*/
+        }*//*
     }
 }
+*/

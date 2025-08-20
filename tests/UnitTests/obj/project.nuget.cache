@@ -1,14 +1,16 @@
 {
   "version": 2,
-  "dgSpecHash": "DusHw7fd6EI=",
-  "success": true,
-  "projectFilePath": "C:\\Users\\Павел\\Desktop\\Profunion\\tests\\UnitTests\\UnitTests.csproj",
+  "dgSpecHash": "ZdxkLt9ufgs=",
+  "success": false,
+  "projectFilePath": "C:\\Users\\Павел\\Desktop\\Микросервисы\\Profunion\\tests\\UnitTests\\UnitTests.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\Павел\\.nuget\\packages\\automapper\\13.0.1\\automapper.13.0.1.nupkg.sha512",
     "C:\\Users\\Павел\\.nuget\\packages\\castle.core\\5.1.1\\castle.core.5.1.1.nupkg.sha512",
+    "C:\\Users\\Павел\\.nuget\\packages\\confluent.kafka\\2.8.0\\confluent.kafka.2.8.0.nupkg.sha512",
     "C:\\Users\\Павел\\.nuget\\packages\\coverlet.collector\\3.2.0\\coverlet.collector.3.2.0.nupkg.sha512",
     "C:\\Users\\Павел\\.nuget\\packages\\konscious.security.cryptography.argon2\\1.3.1\\konscious.security.cryptography.argon2.1.3.1.nupkg.sha512",
     "C:\\Users\\Павел\\.nuget\\packages\\konscious.security.cryptography.blake2\\1.1.1\\konscious.security.cryptography.blake2.1.1.1.nupkg.sha512",
+    "C:\\Users\\Павел\\.nuget\\packages\\librdkafka.redist\\2.8.0\\librdkafka.redist.2.8.0.nupkg.sha512",
     "C:\\Users\\Павел\\.nuget\\packages\\microsoft.aspnetcore.cryptography.internal\\6.0.33\\microsoft.aspnetcore.cryptography.internal.6.0.33.nupkg.sha512",
     "C:\\Users\\Павел\\.nuget\\packages\\microsoft.aspnetcore.cryptography.keyderivation\\6.0.33\\microsoft.aspnetcore.cryptography.keyderivation.6.0.33.nupkg.sha512",
     "C:\\Users\\Павел\\.nuget\\packages\\microsoft.aspnetcore.http.abstractions\\2.2.0\\microsoft.aspnetcore.http.abstractions.2.2.0.nupkg.sha512",
@@ -133,5 +135,17 @@
     "C:\\Users\\Павел\\.nuget\\packages\\xunit.extensibility.execution\\2.4.2\\xunit.extensibility.execution.2.4.2.nupkg.sha512",
     "C:\\Users\\Павел\\.nuget\\packages\\xunit.runner.visualstudio\\2.4.5\\xunit.runner.visualstudio.2.4.5.nupkg.sha512"
   ],
-  "logs": []
+  "logs": [
+    {
+      "code": "NU1104",
+      "level": "Error",
+      "message": "Не удалось найти проект \"C:\\Users\\Павел\\Desktop\\Микросервисы\\Profunion\\src\\Services\\UserControl\\UserControl.csproj\". Убедитесь, что ссылка на проект действительна и файл проекта существует.",
+      "projectPath": "C:\\Users\\Павел\\Desktop\\Микросервисы\\Profunion\\tests\\UnitTests\\UnitTests.csproj",
+      "filePath": "C:\\Users\\Павел\\Desktop\\Микросервисы\\Profunion\\tests\\UnitTests\\UnitTests.csproj",
+      "libraryId": "C:\\Users\\Павел\\Desktop\\Микросервисы\\Profunion\\src\\Services\\UserControl\\UserControl.csproj",
+      "targetGraphs": [
+        "net6.0"
+      ]
+    }
+  ]
 }

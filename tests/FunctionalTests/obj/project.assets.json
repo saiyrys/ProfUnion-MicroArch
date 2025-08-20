@@ -3715,7 +3715,8 @@
         "framework": ".NETCoreApp,Version=v6.0",
         "dependencies": {
           "Auth.Domain": "1.0.0",
-          "Konscious.Security.Cryptography.Argon2": "1.3.1"
+          "Konscious.Security.Cryptography.Argon2": "1.3.1",
+          "Users.Application": "1.0.0"
         },
         "compile": {
           "bin/placeholder/Auth.Infrastructure.dll": {}
@@ -3855,10 +3856,44 @@
           "bin/placeholder/UserControl.dll": {}
         }
       },
+      "Users.Application/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v6.0",
+        "dependencies": {
+          "AutoMapper": "13.0.1",
+          "SendGrid": "9.29.3",
+          "UserControl": "1.0.0",
+          "Users.Control": "1.0.0",
+          "Users.Infrastructure": "1.0.0"
+        },
+        "compile": {
+          "bin/placeholder/Users.Application.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/Users.Application.dll": {}
+        }
+      },
+      "Users.Control/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v6.0",
+        "dependencies": {
+          "Microsoft.AspNetCore.Http.Abstractions": "2.2.0",
+          "Microsoft.EntityFrameworkCore": "6.0.33",
+          "System.IdentityModel.Tokens.Jwt": "8.0.2",
+          "Users.Infrastructure": "1.0.0"
+        },
+        "compile": {
+          "bin/placeholder/Users.Control.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/Users.Control.dll": {}
+        }
+      },
       "Users.Infrastructure/1.0.0": {
         "type": "project",
         "framework": ".NETCoreApp,Version=v6.0",
         "dependencies": {
+          "Confluent.Kafka": "2.8.0",
           "Microsoft.AspNetCore.Identity.EntityFrameworkCore": "6.0.33",
           "Microsoft.EntityFrameworkCore": "6.0.33",
           "Npgsql.EntityFrameworkCore.PostgreSQL": "6.0.29"
@@ -10563,6 +10598,16 @@
       "path": "../../src/Services/UserControl/UserControl.csproj",
       "msbuildProject": "../../src/Services/UserControl/UserControl.csproj"
     },
+    "Users.Application/1.0.0": {
+      "type": "project",
+      "path": "../../src/Users/Users.Application/Users.Application.csproj",
+      "msbuildProject": "../../src/Users/Users.Application/Users.Application.csproj"
+    },
+    "Users.Control/1.0.0": {
+      "type": "project",
+      "path": "../../src/Users/UserControl/Users.Control.csproj",
+      "msbuildProject": "../../src/Users/UserControl/Users.Control.csproj"
+    },
     "Users.Infrastructure/1.0.0": {
       "type": "project",
       "path": "../../src/Users/Users.Infrastructure/Users.Infrastructure.csproj",
@@ -10638,7 +10683,8 @@
         "enableAudit": "true",
         "auditLevel": "low",
         "auditMode": "direct"
-      }
+      },
+      "SdkAnalysisLevel": "9.0.100"
     },
     "frameworks": {
       "net6.0": {
@@ -10693,7 +10739,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.400\\RuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.103\\RuntimeIdentifierGraph.json"
       }
     }
   },

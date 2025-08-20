@@ -103,8 +103,6 @@ namespace EventIntermediate.API.Consumers
                     categories = g.Select(ec => ec.categoriesId).ToList()
                 }).ToList();
 
-           
-
             var serialize = JsonSerializer.Serialize(group);
             Console.WriteLine("Serialized Response Payload: " + serialize);
 

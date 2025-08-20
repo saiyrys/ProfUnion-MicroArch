@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "j/6dXAhSrTM=",
+  "dgSpecHash": "PUlDSR482ng=",
   "success": true,
-  "projectFilePath": "C:\\Users\\Павел\\Desktop\\Profunion\\src\\Category\\Category.Application\\Category.Application.csproj",
+  "projectFilePath": "C:\\Users\\Павел\\Desktop\\Микросервисы\\Profunion\\src\\Category\\Category.Application\\Category.Application.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\Павел\\.nuget\\packages\\automapper\\13.0.1\\automapper.13.0.1.nupkg.sha512",
     "C:\\Users\\Павел\\.nuget\\packages\\microsoft.entityframeworkcore\\6.0.33\\microsoft.entityframeworkcore.6.0.33.nupkg.sha512",

@@ -1,9 +1,11 @@
 {
   "version": 2,
-  "dgSpecHash": "3dfRklp37pc=",
+  "dgSpecHash": "aRz/BvDm97Q=",
   "success": true,
-  "projectFilePath": "C:\\Users\\Павел\\Desktop\\Profunion\\src\\Users\\Users.Infrastructure\\Users.Infrastructure.csproj",
+  "projectFilePath": "C:\\Users\\Павел\\Desktop\\Микросервисы\\Profunion\\src\\Users\\Users.Infrastructure\\Users.Infrastructure.csproj",
   "expectedPackageFiles": [
+    "C:\\Users\\Павел\\.nuget\\packages\\confluent.kafka\\2.8.0\\confluent.kafka.2.8.0.nupkg.sha512",
+    "C:\\Users\\Павел\\.nuget\\packages\\librdkafka.redist\\2.8.0\\librdkafka.redist.2.8.0.nupkg.sha512",
     "C:\\Users\\Павел\\.nuget\\packages\\microsoft.aspnetcore.cryptography.internal\\6.0.33\\microsoft.aspnetcore.cryptography.internal.6.0.33.nupkg.sha512",
     "C:\\Users\\Павел\\.nuget\\packages\\microsoft.aspnetcore.cryptography.keyderivation\\6.0.33\\microsoft.aspnetcore.cryptography.keyderivation.6.0.33.nupkg.sha512",
     "C:\\Users\\Павел\\.nuget\\packages\\microsoft.aspnetcore.identity.entityframeworkcore\\6.0.33\\microsoft.aspnetcore.identity.entityframeworkcore.6.0.33.nupkg.sha512",

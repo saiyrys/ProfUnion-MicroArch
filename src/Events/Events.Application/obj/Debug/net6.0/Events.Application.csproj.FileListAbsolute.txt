@@ -28,3 +28,4 @@ C:\Users\Павел\Desktop\Profunion\src\Events\Events.Application\obj\Debug\ne
 C:\Users\Павел\Desktop\Profunion\src\Events\Events.Application\obj\Debug\net6.0\refint\Events.Application.dll
 C:\Users\Павел\Desktop\Profunion\src\Events\Events.Application\obj\Debug\net6.0\Events.Application.pdb
 C:\Users\Павел\Desktop\Profunion\src\Events\Events.Application\obj\Debug\net6.0\ref\Events.Application.dll
+C:\Users\Павел\Desktop\Profunion\src\Events\Events.Application\bin\Debug\net6.0\EventIntermediate.API.staticwebassets.endpoints.json

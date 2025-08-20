@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "VqLcnR5YxWw=",
+  "dgSpecHash": "N/5QtKRrfVc=",
   "success": true,
-  "projectFilePath": "C:\\Users\\Павел\\Desktop\\Profunion\\src\\Events\\Events.Application\\Events.Application.csproj",
+  "projectFilePath": "C:\\Users\\Павел\\Desktop\\Микросервисы\\Profunion\\src\\Events\\Events.Application\\Events.Application.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\Павел\\.nuget\\packages\\automapper\\13.0.1\\automapper.13.0.1.nupkg.sha512",
     "C:\\Users\\Павел\\.nuget\\packages\\confluent.kafka\\2.8.0\\confluent.kafka.2.8.0.nupkg.sha512",
@@ -150,8 +150,10 @@
     {
       "code": "NU1701",
       "level": "Warning",
-      "warningLevel": 1,
       "message": "Пакет \"Microsoft.AspNet.WebApi.Core 5.3.0\" был восстановлен с помощью \".NETFramework,Version=v4.6.1, .NETFramework,Version=v4.6.2, .NETFramework,Version=v4.7, .NETFramework,Version=v4.7.1, .NETFramework,Version=v4.7.2, .NETFramework,Version=v4.8, .NETFramework,Version=v4.8.1\", а не целевой платформы проекта \"net6.0\". Этот пакет может быть не полностью совместим с вашим проектом.",
+      "projectPath": "C:\\Users\\Павел\\Desktop\\Микросервисы\\Profunion\\src\\Events\\Events.Application\\Events.Application.csproj",
+      "warningLevel": 1,
+      "filePath": "C:\\Users\\Павел\\Desktop\\Микросервисы\\Profunion\\src\\Events\\Events.Application\\Events.Application.csproj",
       "libraryId": "Microsoft.AspNet.WebApi.Core",
       "targetGraphs": [
         "net6.0"

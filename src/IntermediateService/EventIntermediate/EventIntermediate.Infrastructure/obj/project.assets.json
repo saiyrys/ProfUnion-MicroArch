@@ -586,11 +586,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\Павел\\Desktop\\Profunion\\src\\IntermediateService\\EventIntermediate\\EventIntermediate.Infrastructure\\EventIntermediate.Infrastructure.csproj",
+      "projectUniqueName": "C:\\Users\\Павел\\Desktop\\Микросервисы\\Profunion\\src\\IntermediateService\\EventIntermediate\\EventIntermediate.Infrastructure\\EventIntermediate.Infrastructure.csproj",
       "projectName": "EventIntermediate.Infrastructure",
-      "projectPath": "C:\\Users\\Павел\\Desktop\\Profunion\\src\\IntermediateService\\EventIntermediate\\EventIntermediate.Infrastructure\\EventIntermediate.Infrastructure.csproj",
+      "projectPath": "C:\\Users\\Павел\\Desktop\\Микросервисы\\Profunion\\src\\IntermediateService\\EventIntermediate\\EventIntermediate.Infrastructure\\EventIntermediate.Infrastructure.csproj",
       "packagesPath": "C:\\Users\\Павел\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\Павел\\Desktop\\Profunion\\src\\IntermediateService\\EventIntermediate\\EventIntermediate.Infrastructure\\obj\\",
+      "outputPath": "C:\\Users\\Павел\\Desktop\\Микросервисы\\Profunion\\src\\IntermediateService\\EventIntermediate\\EventIntermediate.Infrastructure\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -623,7 +623,8 @@
         "enableAudit": "true",
         "auditLevel": "low",
         "auditMode": "direct"
-      }
+      },
+      "SdkAnalysisLevel": "9.0.300"
     },
     "frameworks": {
       "net6.0": {
@@ -650,7 +651,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.400\\RuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.304\\RuntimeIdentifierGraph.json"
       }
     }
   }
